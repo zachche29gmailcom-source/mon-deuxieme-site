@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="NEXORA réunit vos outils de productivité et de création dans un espace simple.">
+  <title>NEXORA — Tous vos outils, un seul espace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="NEXORA accueil"><span class="brand-mark">N</span><span>NEXORA</span></a>
+      <div class="workspace-label">ESPACE DE TRAVAIL</div>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <button class="nav-link active" data-view="overview"><span class="nav-icon">⌂</span> Vue d'ensemble</button>
+        <button class="nav-link" data-view="tools"><span class="nav-icon">✧</span> Tous les outils <span class="nav-count">6</span></button>
+        <button class="nav-link" data-view="tasks"><span class="nav-icon">✓</span> Mes tâches</button>
+        <button class="nav-link" data-view="notes"><span class="nav-icon">▤</span> Mes notes</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="upgrade-icon">✦</div><strong>Passez à la vitesse supérieure</strong><p>Découvrez les formules NEXORA.</p><button class="upgrade-button" data-view="pricing">Voir les offres <span>↗</span></button></div>
+        <div class="profile"><div class="avatar">N</div><div><strong>Mon espace</strong><small>Version découverte</small></div><span class="profile-dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Ouvrir le menu">☰</button>
+        <div class="breadcrumb">Espace de travail <span>/</span> <strong id="breadcrumbCurrent">Vue d'ensemble</strong></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">Tout est prêt</span><button class="top-avatar">N</button></div>
+      </header>
+
+      <section class="view active" id="view-overview">
+        <div class="welcome-row"><div><div class="eyebrow">MARDI · VOTRE ESPACE PERSONNEL</div><h1>Faites avancer vos idées<span class="accent">.</span></h1><p class="subtitle">Un espace clair pour créer, organiser et aller plus loin.</p></div><div class="welcome-orb"><span>✦</span></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Outils disponibles</span><span class="stat-icon purple">✧</span></div><strong>06</strong><small>Prêts à être utilisés</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Tâches en cours</span><span class="stat-icon blue">✓</span></div><strong id="taskStat">00</strong><small>Dans votre espace</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Notes enregistrées</span><span class="stat-icon pink">▤</span></div><strong id="noteStat">00</strong><small>Sauvegardées sur cet appareil</small></article>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">VOTRE BOÎTE À OUTILS</div><h2>Que souhaitez-vous faire ?</h2></div><button class="text-button" data-view="tools">Tout explorer <span>→</span></button></div>
+        <div class="tools-grid">
+          <button class="tool-card" data-tool="writer"><span class="tool-icon violet">✍</span><span class="tool-title">Assistant de rédaction</span><span class="tool-desc">Préparez un texte à partir de quelques idées.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="ideas"><span class="tool-icon orange">✦</span><span class="tool-title">Générateur d'idées</span><span class="tool-desc">Trouvez de nouvelles pistes pour vos projets.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="tasks"><span class="tool-icon green">✓</span><span class="tool-title">Gestionnaire de tâches</span><span class="tool-desc">Gardez le fil de vos priorités.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="notes"><span class="tool-icon blue">▤</span><span class="tool-title">Bloc-notes</span><span class="tool-desc">Capturez vos idées au même endroit.</span><span class="tool-arrow">↗</span></button>
+        </div>
+        <div class="bottom-grid"><div class="panel"><div class="panel-heading"><div><div class="eyebrow">POUR BIEN DÉMARRER</div><h3>Votre espace, vos habitudes</h3></div><span class="panel-symbol">✦</span></div><p class="panel-copy">Ajoutez une tâche, notez une idée ou testez un outil. Vos données de démonstration sont conservées dans ce navigateur.</p><button class="primary-button" data-view="tasks">Créer ma première tâche <span>→</span></button></div><div class="quote-panel"><span class="quote-mark">“</span><p>Les grandes idées avancent grâce aux petites actions répétées.</p><span class="quote-caption">UN PAS APRÈS L'AUTRE</span></div></div>
+      </section>
+
+      <section class="view" id="view-tools">
+        <div class="page-heading"><div class="eyebrow">NEXORA · BIBLIOTHÈQUE</div><h1>Tous les outils<span class="accent">.</span></h1><p class="subtitle">Des outils simples pour vous aider à passer de l'idée à l'action.</p></div>
+        <div class="tools-grid all-tools">
+          <button class="tool-card" data-tool="writer"><span class="tool-icon violet">✍</span><span class="tool-title">Assistant de rédaction</span><span class="tool-desc">Structurez un texte à partir de vos notes.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="ideas"><span class="tool-icon orange">✦</span><span class="tool-title">Générateur d'idées</span><span class="tool-desc">Débloquez votre créativité.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="tasks"><span class="tool-icon green">✓</span><span class="tool-title">Gestionnaire de tâches</span><span class="tool-desc">Organisez vos prochaines étapes.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="notes"><span class="tool-icon blue">▤</span><span class="tool-title">Bloc-notes</span><span class="tool-desc">Gardez vos idées à portée de main.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="bio"><span class="tool-icon pink">＠</span><span class="tool-title">Bio express</span><span class="tool-desc">Préparez une courte présentation.</span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card" data-tool="checklist"><span class="tool-icon yellow">▣</span><span class="tool-title">Liste de préparation</span><span class="tool-desc">Créez une checklist pour votre projet.</span><span class="tool-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="view" id="view-tasks">
+        <div class="page-heading"><div class="eyebrow">ORGANISATION</div><h1>Mes tâches<span class="accent">.</span></h1><p class="subtitle">Une petite étape aujourd'hui, un grand progrès demain.</p></div>
+        <div class="panel task-panel"><form id="taskForm" class="input-row"><input id="taskInput" type="text" placeholder="Ex. Préparer la présentation du projet…" maxlength="120" required><button class="primary-button" type="submit">Ajouter <span>＋</span></button></form><div class="list-meta"><span id="taskCount">0 tâche</span><button class="text-button" id="clearDone">Effacer les terminées</button></div><ul id="taskList" class="task-list"></ul><div id="taskEmpty" class="empty-state"><span>✓</span><strong>Votre liste est vide</strong><p>Ajoutez une première tâche pour commencer.</p></div></div>
+      </section>
+
+      <section class="view" id="view-notes">
+        <div class="page-heading"><div class="eyebrow">VOTRE CARNET</div><h1>Mes notes<span class="accent">.</span></h1><p class="subtitle">Vos idées restent à portée de main sur cet appareil.</p></div>
+        <div class="panel notes-panel"><label for="noteTitle">Titre de la note</label><input id="noteTitle" class="field" placeholder="Une idée à ne pas oublier…" maxlength="80"><label for="noteBody">Votre note</label><textarea id="noteBody" class="field textarea" placeholder="Écrivez ici…" rows="5" maxlength="2000"></textarea><div class="form-footer"><span id="saveStatus">Enregistrement local automatique après sauvegarde.</span><button id="saveNote" class="primary-button">Enregistrer la note <span>↗</span></button></div><div class="saved-notes" id="savedNotes"></div></div>
+      </section>
+
+      <section class="view" id="view-pricing">
+        <div class="page-heading centered"><div class="eyebrow">DES OFFRES SIMPLES</div><h1>Choisissez votre rythme<span class="accent">.</span></h1><p class="subtitle">Commencez gratuitement. Passez à une formule supérieure quand vous en avez besoin.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card"><div class="price-name">Gratuit</div><p class="price-desc">Pour découvrir NEXORA.</p><div class="price">0 €<small>/ mois</small></div><ul><li>Outils essentiels</li><li>Gestion des tâches</li><li>Notes sur votre appareil</li></ul><button class="secondary-button" disabled>Votre formule actuelle</button></article>
+          <article class="price-card featured"><div class="popular-tag">POPULAIRE</div><div class="price-name">Starter</div><p class="price-desc">Pour vos projets du quotidien.</p><div class="price">2,99 €<small>/ mois</small></div><div class="annual-hint">ou 29,99 € / an</div><ul><li>Plus de possibilités</li><li>Outils de création</li><li>Expérience sans limites de démonstration</li></ul><button class="primary-button" data-demo-plan="Starter">Bientôt disponible</button></article>
+          <article class="price-card"><div class="price-name">Premium</div><p class="price-desc">Pour aller plus loin.</p><div class="price">5,99 €<small>/ mois</small></div><div class="annual-hint">ou 59,99 € / an</div><ul><li>Tout Starter</li><li>Fonctions avancées</li><li>Plus de contrôle sur vos projets</li></ul><button class="secondary-button" data-demo-plan="Premium">Bientôt disponible</button></article>
+          <article class="price-card"><div class="price-name">Pro</div><p class="price-desc">Pour un usage intensif.</p><div class="price">9,99 €<small>/ mois</small></div><div class="annual-hint">ou 99,99 € / an</div><ul><li>Tout Premium</li><li>Outils professionnels</li><li>Accès prioritaire aux nouveautés</li></ul><button class="secondary-button" data-demo-plan="Pro">Bientôt disponible</button></article>
+        </div>
+        <p class="pricing-note">Les offres sont présentées à titre de prototype. Aucun paiement ni abonnement réel n'est activé.</p>
+      </section>
+
+      <section class="view" id="view-tool">
+        <div class="page-heading"><button class="back-button" data-view="tools">← Retour aux outils</button><div class="eyebrow">OUTIL NEXORA</div><h1 id="toolHeading">Assistant de rédaction<span class="accent">.</span></h1><p class="subtitle" id="toolSubheading">Transformez vos idées en un premier brouillon.</p></div>
+        <div class="panel tool-workspace" id="toolWorkspace"></div>
+      </section>
+      <footer class="footer"><span>© 2026 NEXORA</span><span>Un espace pour faire avancer vos idées.</span><span>Prototype en développement</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
