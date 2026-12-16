@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SmartPrice aide à comparer des produits et à faire un choix éclairé.">
+  <meta name="theme-color" content="#101827">
+  <title>SmartPrice — Acheter mieux, simplement</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SmartPrice accueil"><span class="brand-mark">S</span> smartprice<span class="dot">.</span></a>
+    <nav><a href="#comparateur">Comparateur</a><a href="#methode">Notre méthode</a></nav>
+    <a class="nav-cta" href="#comparateur">Comparer maintenant</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> LE BON CHOIX, SANS SE PRENDRE LA TÊTE</div>
+      <h1>Le meilleur choix.<br><em>Pas forcément le plus cher.</em></h1>
+      <p class="hero-copy">Comparez des produits, comprenez les différences et trouvez celui qui correspond vraiment à vos besoins.</p>
+      <a class="primary" href="#comparateur">Découvrir le comparateur <span>→</span></a>
+      <div class="hero-note">Comparaison claire · Conseils pratiques · Aucun classement sponsorisé dans cette démo</div>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+    <section class="tool-section" id="comparateur">
+      <div class="section-heading"><div><div class="eyebrow">LE COMPARATEUR</div><h2>Trouvez votre prochain achat.</h2></div><p>Choisissez une catégorie ou recherchez un produit.</p></div>
+      <div class="search-panel">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Ex. casque audio, clavier, gourde…" autocomplete="off"><button id="clear" aria-label="Effacer la recherche">×</button></label>
+        <div class="filters" role="group" aria-label="Catégories">
+          <button class="filter active" data-category="Tous">Tout</button><button class="filter" data-category="Audio">Audio</button><button class="filter" data-category="Informatique">Informatique</button><button class="filter" data-category="Maison">Maison</button>
+        </div>
+      </div>
+      <div class="results-meta"><span id="result-count">4 idées à comparer</span><span class="demo-label">PRIX DE DÉMONSTRATION</span></div>
+      <div class="product-grid" id="products" aria-live="polite"></div>
+      <p class="empty" id="empty" hidden>Aucun produit trouvé. Essayez un autre mot-clé.</p>
+      <div class="disclaimer"><strong>À savoir :</strong> les produits et prix affichés sont des exemples fictifs pour démontrer le fonctionnement du site. Ils ne correspondent pas à des offres commerciales en temps réel.</div>
+    </section>
+    <section class="method" id="methode">
+      <div><div class="eyebrow">UNE COMPARAISON UTILE</div><h2>Choisir selon vos critères,<br>pas selon le marketing.</h2></div>
+      <div class="method-cards"><article><b>01</b><h3>Définissez votre besoin</h3><p>Partez de l'usage, du budget et des fonctions qui comptent vraiment pour vous.</p></article><article><b>02</b><h3>Comparez l'essentiel</h3><p>Regardez les caractéristiques importantes plutôt que les slogans publicitaires.</p></article><article><b>03</b><h3>Prenez votre décision</h3><p>Vérifiez toujours le prix et les conditions sur le site du vendeur avant d'acheter.</p></article></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span> smartprice<span class="dot">.</span></a><span>© <span id="year"></span> SmartPrice. Projet indépendant.</span><a href="mailto:contact@example.com">Contact</a></footer>
+  <dialog id="details"><button class="close" id="close" aria-label="Fermer">×</button><div id="detail-content"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
